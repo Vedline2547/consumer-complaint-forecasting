@@ -1,0 +1,4 @@
+,MAE,RMSE,WAPE (%)
+Naive Baseline,129.64,235.26,10.95
+Random Forest,130.42,225.09,11.02
+Gradient Boosting,104.15,190.75,8.8

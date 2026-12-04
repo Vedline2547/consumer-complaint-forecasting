@@ -1,0 +1,56 @@
+Product,Date,Actual,Predicted
+Checking or savings account,2022-09-01,497,527.0
+Checking or savings account,2022-10-01,463,497.0
+Checking or savings account,2022-11-01,473,463.0
+Checking or savings account,2022-12-01,500,473.0
+Checking or savings account,2023-01-01,533,500.0
+Checking or savings account,2023-02-01,496,533.0
+Checking or savings account,2023-03-01,489,496.0
+Checking or savings account,2023-04-01,468,489.0
+Checking or savings account,2023-05-01,492,468.0
+Checking or savings account,2023-06-01,423,492.0
+Checking or savings account,2023-07-01,883,423.0
+Credit card or prepaid card,2022-09-01,286,334.0
+Credit card or prepaid card,2022-10-01,319,286.0
+Credit card or prepaid card,2022-11-01,316,319.0
+Credit card or prepaid card,2022-12-01,319,316.0
+Credit card or prepaid card,2023-01-01,298,319.0
+Credit card or prepaid card,2023-02-01,261,298.0
+Credit card or prepaid card,2023-03-01,344,261.0
+Credit card or prepaid card,2023-04-01,267,344.0
+Credit card or prepaid card,2023-05-01,267,267.0
+Credit card or prepaid card,2023-06-01,281,267.0
+Credit card or prepaid card,2023-07-01,483,281.0
+"Credit reporting, credit repair services, or other personal consumer reports",2022-09-01,174,152.99
+"Credit reporting, credit repair services, or other personal consumer reports",2022-10-01,146,142.18
+"Credit reporting, credit repair services, or other personal consumer reports",2022-11-01,155,130.28
+"Credit reporting, credit repair services, or other personal consumer reports",2022-12-01,156,137.4
+"Credit reporting, credit repair services, or other personal consumer reports",2023-01-01,160,157.48
+"Credit reporting, credit repair services, or other personal consumer reports",2023-02-01,158,157.48
+"Credit reporting, credit repair services, or other personal consumer reports",2023-03-01,201,157.48
+"Credit reporting, credit repair services, or other personal consumer reports",2023-04-01,165,159.29
+"Credit reporting, credit repair services, or other personal consumer reports",2023-05-01,161,149.03
+"Credit reporting, credit repair services, or other personal consumer reports",2023-06-01,168,137.45
+"Credit reporting, credit repair services, or other personal consumer reports",2023-07-01,182,143.15
+Mortgage,2022-09-01,74,83.04
+Mortgage,2022-10-01,47,80.84
+Mortgage,2022-11-01,43,67.52
+Mortgage,2022-12-01,40,66.17
+Mortgage,2023-01-01,48,70.51
+Mortgage,2023-02-01,37,82.68
+Mortgage,2023-03-01,45,82.12
+Mortgage,2023-04-01,36,71.9
+Mortgage,2023-05-01,64,82.68
+Mortgage,2023-06-01,33,81.77
+Mortgage,2023-07-01,60,85.91
+"Money transfer, virtual currency, or money service",2022-09-01,112,116.0
+"Money transfer, virtual currency, or money service",2022-10-01,95,112.0
+"Money transfer, virtual currency, or money service",2022-11-01,96,95.0
+"Money transfer, virtual currency, or money service",2022-12-01,87,96.0
+"Money transfer, virtual currency, or money service",2023-01-01,89,87.0
+"Money transfer, virtual currency, or money service",2023-02-01,85,89.0
+"Money transfer, virtual currency, or money service",2023-03-01,105,85.0
+"Money transfer, virtual currency, or money service",2023-04-01,77,105.0
+"Money transfer, virtual currency, or money service",2023-05-01,68,77.0
+"Money transfer, virtual currency, or money service",2023-06-01,75,68.0
+"Money transfer, virtual currency, or money service",2023-07-01,77,75.0

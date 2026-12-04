@@ -1,0 +1,16 @@
+Product,Model,MAE,RMSE,WAPE (%)
+Checking or savings account,Naive Baseline,45.82,58.98,11.87
+Checking or savings account,Random Forest,55.96,78.73,14.5
+Checking or savings account,Gradient Boosting,58.74,79.13,15.22
+Credit card or prepaid card,Naive Baseline,24.09,28.79,8.84
+Credit card or prepaid card,Random Forest,26.42,35.4,9.69
+Credit card or prepaid card,Gradient Boosting,31.69,38.27,11.62
+"Credit reporting, credit repair services, or other personal consumer reports",Naive Baseline,22.64,25.7,15.58
+"Credit reporting, credit repair services, or other personal consumer reports",Random Forest,21.62,23.71,14.88
+"Credit reporting, credit repair services, or other personal consumer reports",Gradient Boosting,21.33,26.21,14.68
+Mortgage,Naive Baseline,14.64,15.54,20.69
+Mortgage,Random Forest,9.2,10.75,13.01
+Mortgage,Gradient Boosting,8.99,10.93,12.71
+"Money transfer, virtual currency, or money service",Naive Baseline,10.36,11.69,14.18
+"Money transfer, virtual currency, or money service",Random Forest,22.96,31.17,31.41
+"Money transfer, virtual currency, or money service",Gradient Boosting,21.97,30.56,30.06

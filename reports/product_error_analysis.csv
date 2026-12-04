@@ -1,0 +1,6 @@
+Product,Mean_Actual,Mean_Predicted,Mean_Error,Mean_Absolute_Error
+Checking or savings account,519.73,487.36,32.36,68.36
+Credit card or prepaid card,312.82,299.27,13.55,47.36
+"Credit reporting, credit repair services, or other personal consumer reports",166.0,147.66,18.34,18.34
+"Money transfer, virtual currency, or money service",87.82,91.36,-3.55,9.36
+Mortgage,47.91,77.74,-29.83,29.83

@@ -1,0 +1,6 @@
+Product,Selected Model,MAE,RMSE,WAPE (%)
+Checking or savings account,Naive Baseline,68.36,142.31,13.15
+Credit card or prepaid card,Naive Baseline,47.36,73.26,15.14
+"Credit reporting, credit repair services, or other personal consumer reports",Gradient Boosting,18.34,23.22,11.05
+Mortgage,Gradient Boosting,29.83,31.87,62.27
+"Money transfer, virtual currency, or money service",Naive Baseline,9.36,12.52,10.66
